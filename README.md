@@ -14,4 +14,4 @@ Frontend-deep, full-stack capable. Ten years across the full range: greenfield s
 
 ### 👉 [linkedin.com/in/andrzejziolek](https://www.linkedin.com/in/andrzejziolek)
 
-🌐 [ajzk.pl](https://ajzk.pl) &nbsp;·&nbsp; open to founding & staff-level web engineering roles
+🌐 [ajzk.pl](https://ajzk.pl) &nbsp;·&nbsp; open to founding & staff/senior-level web engineering roles
