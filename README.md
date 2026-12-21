@@ -1,6 +1,6 @@
 ### Hi, I'm Andrzej 👋
 
-**Staff Frontend & Full-Stack Engineer · Delivery Lead**
+**Staff Software Engineer · Product Engineer · Delivery Lead**
 
 I build products people admire — and grow the teams that ship them.
 
